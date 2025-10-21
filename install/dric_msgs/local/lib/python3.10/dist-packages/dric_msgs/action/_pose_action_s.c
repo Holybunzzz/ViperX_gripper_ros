@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/build/dric_msgs/rosidl_generator_py/dric_msgs/action/_pose_action_s.c

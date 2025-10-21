@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/src/dric-ros2-controllers/delta_arm_controllers/test/servo_controller_joint_pos_test.py

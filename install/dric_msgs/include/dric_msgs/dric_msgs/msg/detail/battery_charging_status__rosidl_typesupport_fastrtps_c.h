@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/build/dric_msgs/rosidl_typesupport_fastrtps_c/dric_msgs/msg/detail/battery_charging_status__rosidl_typesupport_fastrtps_c.h

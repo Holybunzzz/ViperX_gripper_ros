@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/build/dric_msgs/rosidl_typesupport_fastrtps_c/dric_msgs/msg/detail/pose_command__rosidl_typesupport_fastrtps_c.h

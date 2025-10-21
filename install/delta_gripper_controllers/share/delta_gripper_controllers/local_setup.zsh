@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/build/delta_gripper_controllers/ament_cmake_environment_hooks/local_setup.zsh

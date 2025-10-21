@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/build/delta_gripper_controllers/include/delta_gripper_controllers/gripper_action_controller_parameters.hpp

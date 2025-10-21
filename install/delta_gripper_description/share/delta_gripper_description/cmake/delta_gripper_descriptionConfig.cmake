@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/build/delta_gripper_description/ament_cmake_core/delta_gripper_descriptionConfig.cmake

@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/build/dric_msgs/rosidl_generator_c/dric_msgs/msg/detail/gripper_command_stamped__type_support.h

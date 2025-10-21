@@ -1,0 +1,8 @@
+# Request
+dric_msgs/PoseCommand pose_command
+---
+# Result
+bool success
+---
+# Feedback
+uint8 percentage

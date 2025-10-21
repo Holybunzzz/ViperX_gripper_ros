@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/build/dric_msgs/rosidl_typesupport_introspection_c/dric_msgs/srv/detail/servo_command_type__rosidl_typesupport_introspection_c.h

@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/build/dmr_controllers/include/dmr_controllers/dmr_controller_parameters.hpp

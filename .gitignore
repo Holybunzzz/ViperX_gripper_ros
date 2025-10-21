@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+build/
+dist/
+.vscode/
+.idea/
+node_modules/
+.venv/
+.env
+*.log
+*.zip
+*.tar.gz

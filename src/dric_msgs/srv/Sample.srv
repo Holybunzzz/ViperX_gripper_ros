@@ -1,0 +1,6 @@
+# request
+bool aa
+
+---
+# response
+dric_msgs/Sample[] aa

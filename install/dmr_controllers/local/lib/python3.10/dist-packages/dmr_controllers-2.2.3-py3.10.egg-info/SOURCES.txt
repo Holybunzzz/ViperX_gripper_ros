@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/build/dmr_controllers/ament_cmake_python/dmr_controllers/dmr_controllers.egg-info/SOURCES.txt

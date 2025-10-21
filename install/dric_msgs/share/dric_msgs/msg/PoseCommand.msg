@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/src/dric_msgs/msg/PoseCommand.msg

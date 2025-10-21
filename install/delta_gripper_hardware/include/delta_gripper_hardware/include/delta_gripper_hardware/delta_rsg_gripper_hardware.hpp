@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/src/delta-gripper-ros2-driver/delta_gripper_hardware/include/delta_gripper_hardware/delta_rsg_gripper_hardware.hpp

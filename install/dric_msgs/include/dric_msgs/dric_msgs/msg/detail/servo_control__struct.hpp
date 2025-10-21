@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/build/dric_msgs/rosidl_generator_cpp/dric_msgs/msg/detail/servo_control__struct.hpp

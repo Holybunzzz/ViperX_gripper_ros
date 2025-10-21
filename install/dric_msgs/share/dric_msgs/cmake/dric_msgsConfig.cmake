@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/build/dric_msgs/ament_cmake_core/dric_msgsConfig.cmake

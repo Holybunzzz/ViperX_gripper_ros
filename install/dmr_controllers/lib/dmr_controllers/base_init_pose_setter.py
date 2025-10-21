@@ -1,0 +1,1 @@
+/home/jimchou/modbus_gripper_ws/src/dric-ros2-controllers/dmr_controllers/dmr_controllers/base_init_pose_setter.py
